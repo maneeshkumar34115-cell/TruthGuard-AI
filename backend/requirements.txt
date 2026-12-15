@@ -1,0 +1,20 @@
+# Core API, Config, Validation & Testing
+fastapi==0.135.1
+uvicorn[standard]==0.42.0
+pydantic==2.12.5
+pydantic-settings==2.9.1
+python-dotenv==1.1.0
+python-multipart==0.0.20
+pillow==11.2.1
+pytest==8.3.5
+httpx==0.28.1
+
+# ML & Deep Learning Pipelines
+scikit-learn
+joblib
+torch
+torchvision
+transformers
+datasets
+pandas
+numpy

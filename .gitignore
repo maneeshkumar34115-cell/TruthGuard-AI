@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.pytest_cache/
+.coverage
+
+# Environment, Secrets & Local DB
+.env
+*.env
+!.env.example
+*.pem
+*.key
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Large Raw/Processed Datasets (reproducible via backend/datasets/*.py)
+backend/datasets/raw/
+backend/datasets/processed/
+backend/datasets/images/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# OS / Editor / Temp Caches
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+tmp/
+temp/
